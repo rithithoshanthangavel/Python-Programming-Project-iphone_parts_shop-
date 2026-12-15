@@ -1,0 +1,9 @@
+model,code,name,rate,quantity
+iPhone 18 Pro Max,display,Display,45.00,20
+iPhone 18 Pro Max,battery,Battery,12.50,30
+iPhone 18 Pro Max,camera,Camera,25.00,15
+iPhone 18 Pro Max,ccboard,CC board,8.00,4
+iPhone Duo,display,Display,120.00,10
+iPhone Duo,battery,Battery,18.00,12
+iPhone Duo,camera,Camera,35.00,8
+iPhone Duo,ccboard,CC board,11.00,6
